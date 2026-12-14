@@ -12,7 +12,14 @@
 
 <!-- 基礎・実装・発展のどれか1つに取り組めば完了です。 -->
 
-- 取り組んだレベル：基礎 / 実装 / 発展
-- やったこと：
+- 取り組んだレベル：基礎 
+- やったこと：gemini-3.1-flash-liteで３回回してみる。
 - 結果：
-- 気づき・疑問：
+「ベースラインから変わったもの: モデル」の表示になる。
+pass_rate、citation_rate、expected_lecture_rateの値がSTPEP１で１だったのに0.77になった。
+`latency_sec`、`latency_sec_median`、`latency_sec_max`の値は半分から三分の一になった。
+`requests_per_question`は２で変わらず・
+`input_tokens`は3倍に増加。
+`output_tokens`は3.5倍になった。
+`model_version`はgemini-3.5-flash-liteからgemini-3.1-flash-lite。
+- 気づき・疑問：今回はより軽いモデルとの比較を行った。処理時間は早くなったが2回不合格となったので使用できない。しかしトークンは同等以上消費するのでコスト面での優位性もない。
